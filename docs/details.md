@@ -45,7 +45,7 @@ time is vanilla work this mod does not touch: reading the directory and opening 
 ## Compatibility and Mixin
 
 Compatible with OptiFine 1.8.9 HD U M5 as a mod jar and with other Mixin 0.7.11 mods. Uses
-`@Inject`, `@Redirect` and `@ModifyConstant` only, no `@Overwrite`. The mixin config is marked
+`@Inject` and `@Redirect` only, no `@Overwrite`. The mixin config is marked
 required: if a future OptiFine or Forge build changes a patched method, the game fails at launch
 with a Mixin error naming fastpacks instead of silently running slow.
 
